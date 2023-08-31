@@ -1,21 +1,21 @@
-This Mod for TIBCO Spotfire® is similar to a line chart, except that the area below the lines is filled with colors to represent and compare the evolution of quantitative values over a time period. Values of each category are displayed on top of each other, allowing to understand the evolution of both the total of a numeric variable, and the importance of each category.
+This Mod for Spotfire® is similar to a line chart, except that the area below the lines is filled with colors to represent and compare the evolution of quantitative values over a time period. Values of each category are displayed on top of each other, allowing to understand the evolution of both the total of a numeric variable, and the importance of each category.
 
 # Installation
 
-## Opening the visualization in TIBCO Spotfire® Analyst
+## Opening the visualization in Spotfire® Analyst
 
-1. From this repository [Releases section](https://github.com/tibcoSoftware/spotfire-mod-area/releases), locate and download the .mod file.
-2. Drag the .mod file into an analysis in TIBCO Spotfire® Analyst.
+1. From this repository [Releases section](https://github.com/spotfiresoftware/spotfire-mod-area/releases), locate and download the .mod file.
+2. Drag the .mod file into an analysis in Spotfire® Analyst.
 
-For information on how to use and share visualizations mods, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
+For information on how to use and share visualizations mods, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
 
-## Running the project in TIBCO Spotfire®
+## Running the project in Spotfire®
 
-1. From this repository [Releases section](https://github.com/tibcoSoftware/spotfire-mod-area/releases), locate and download the source code.
-2. [Build the project](https://github.com/tibcoSoftware/spotfire-mod-area) in your preferred code editor. [Microsoft Visual Studio Code](https://code.visualstudio.com) is highly recommended.
-3. Open an analysis in TIBCO Spotfire® and select Tools > Development > Create visualization mod from the menubar to connect to the project.
+1. From this repository [Releases section](https://github.com/spotfiresoftware/spotfire-mod-area/releases), locate and download the source code.
+2. [Build the project](https://github.com/spotfiresoftware/spotfire-mod-area) in your preferred code editor. [Microsoft Visual Studio Code](https://code.visualstudio.com) is highly recommended.
+3. Open an analysis in Spotfire® and select Tools > Development > Create visualization mod from the menubar to connect to the project.
 
-For information on how to get started with visualization mod development, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
+For information on how to get started with visualization mod development, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
 
 # Data Requirement
 
